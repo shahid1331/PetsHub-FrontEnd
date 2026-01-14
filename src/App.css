@@ -1,0 +1,40 @@
+
+@media screen and (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .orders-table {
+    font-size: 12px;
+    overflow-x: auto;
+    display: block;
+  }
+
+  .orders-container {
+    padding: 8px;
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  body {
+    font-size: 16px;
+  }
+
+  .orders-container {
+    max-width: 90%;
+    margin: auto;
+  }
+}
+
+/* For desktops (above 1024px) */
+@media screen and (min-width: 1025px) {
+  body {
+    font-size: 18px;
+  }
+
+  .orders-container {
+    max-width: 1200px;
+    margin: auto;
+  }
+}

@@ -1,0 +1,87 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #2c5aa0, #ffe0e0);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-form {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #cc0000;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-form input:focus {
+  border-color: #ff4444;
+}
+
+.forgot-pass {
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.forgot-pass a {
+  color: #cc0000;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.login-form button {
+   width: 60%;
+  padding: 12px;
+  background: linear-gradient(to right, #2c5aa0, #ff4b2b); 
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 12px rgba(255, 65, 108, 0.4);
+  position: relative;
+  overflow: hidden;
+  left: 19%;
+}
+.login-form button::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-45deg);
+  transition: left 0.5s;
+}
+.login-form button:hover::after {
+  left: 100%;
+}
+.login-form button:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 65, 108, 0.5);
+}
+.message {
+  margin-top: 15px;
+  text-align: center;
+  color: #444;
+}

@@ -1,0 +1,113 @@
+.recommended-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f7f8fd;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.section-subtitle {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 16px;
+}
+
+.product-list {
+  display: flex;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+ 
+}
+
+
+
+.product-card {
+  min-width: 80px;
+  flex-shrink: 0;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #00795c;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.product-img {
+  width: 70px;
+  height: 8rem;
+  display: block;
+}
+
+.product-name {
+  font-size: 14px;
+  margin: 10px 0 5px;
+  min-height: 40px;
+}
+
+.product-price {
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.product-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  justify-content: center;
+}
+.product-card1 {
+  background: #f4f1f1;
+  border-radius: 10px;
+  width: 150px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+.tag {
+  padding: 4px 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.view-all-btn {
+  margin-top: 30px;
+  padding: 10px 30px;
+  background: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+@media (max-width: 1024px) {
+  .product-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

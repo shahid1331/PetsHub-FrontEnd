@@ -1,0 +1,62 @@
+.shop-by-pet {
+  text-align: center;
+  background: white;
+  padding: 20px;
+}
+
+.shop-by-pet h2 {
+  font-size: 2rem;
+  font-family: 'Comic Neue', cursive;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.pet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.pet-image img {
+  height: 8rem;
+  border-radius: 40% 60% 65% 35% / 40% 35% 65% 60%;
+}
+
+.pet-link {
+  text-decoration: none;
+  color: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.pet-link:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .shop-by-pet h2 {
+    font-size: 1.5rem;
+  }
+
+  .pet-image img {
+    height: 6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-by-pet h2 {
+    font-size: 1.2rem;
+  }
+
+  .pet-grid {
+    gap: 15px;
+  }
+
+  .pet-image img {
+    height: 5rem;
+  }
+}

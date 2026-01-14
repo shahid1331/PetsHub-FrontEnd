@@ -1,0 +1,144 @@
+.prd-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.prd-page h2 {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.controls-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.search-input {
+  flex: 1 1 300px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1.5px solid #2ca5aa;
+  border-radius: 6px;
+  outline-offset: 2px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #1f7e80;
+}
+
+.sort-select {
+  width: 180px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #2ca5aa;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.sort-select:focus {
+  border-color: #1f7e80;
+}
+
+.prd-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.prd-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.prd-card:hover {
+  box-shadow: 0 5px 15px rgb(0 0 0 / 0.2);
+}
+
+.prd-card img {
+  max-width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+.prd-card h4 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  color: #222;
+  min-height: 2.5em;
+}
+
+.prd-card p {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.view-details-button {
+  padding: 8px 16px;
+  background-color: #2c5aa0;
+  color: white;
+  font-weight: 600;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.view-details-button:hover {
+  background-color: #2c5aa9;
+}
+
+
+@media (max-width: 1100px) {
+  .prd-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .prd-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .controls-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+  .sort-select {
+    width: 100%;
+    max-width: 300px;
+  }
+  .search-input {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 450px) {
+  .prd-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,141 @@
+.cart-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px 25px;
+  background: #fffdf9;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.cart-container h2 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #3c3c3c;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fafafa;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 15px 18px;
+  box-shadow: 0 1.5px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.cart-item:hover {
+  transform: scale(1.01);
+}
+
+.cart-item-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.cart-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid #eee;
+}
+
+.cart-item h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.cart-item p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.cart-item button {
+  padding: 4px 9px;
+  background-color: #ddd;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.remove-btn {
+  padding: 7px 14px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.3s;
+  min-width: 90px;
+}
+
+.remove-btn:hover {
+  background: #e74c3c;
+}
+
+.total-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  padding: 15px 20px;
+  background: #f6f6f6;
+  border-radius: 12px;
+}
+
+.total-bar h3 {
+  font-size: 22px;
+  color: #2c3e50;
+}
+
+.clear-btn {
+  padding: 9px 20px;
+  background: red;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  min-width: 110px;
+  transition: background 0.1s ease;
+}
+
+.clear-btn:hover {
+  background: #f33520;
+}
+
+.checkout-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #2c5aa0, #1e3c72);
+  color: white;
+  border: none;
+  font-size: 17px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background: #335dcc;
+}
+
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #999;
+}

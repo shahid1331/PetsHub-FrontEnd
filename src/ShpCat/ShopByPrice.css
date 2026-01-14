@@ -1,0 +1,40 @@
+.shop-by-price {
+  padding: 20px;
+  text-align: center;
+}
+
+.shop-by-price-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.price-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.price-card {
+  width: 150px;
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.price-card:hover {
+  transform: scale(1.05);
+}
+
+.price-heading {
+  font-size: 14px;
+  margin: 0;
+}
+
+.price-value {
+  font-size: 20px;
+  margin: 5px 0 0;
+}
